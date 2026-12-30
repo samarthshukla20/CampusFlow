@@ -404,6 +404,10 @@ Specialization: Artificial Intelligence & Machine Learning
 
 ---
 
-## License
+## 📄 License
 
-This project was developed as an academic project for educational purposes.
+This project is licensed under the **MIT License**.
+
+You are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of this project, subject to the conditions of the MIT License.
+
+See the [LICENSE](LICENSE) file for the full license text.
